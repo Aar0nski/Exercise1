@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/aaronenander/Skolan/Exercise1/Exercise1.csproj",
+      "projectUniqueName": "/Users/aaronenander/Skolan/Exercise2/Exercise1.csproj",
       "projectName": "Exercise1",
-      "projectPath": "/Users/aaronenander/Skolan/Exercise1/Exercise1.csproj",
+      "projectPath": "/Users/aaronenander/Skolan/Exercise2/Exercise1.csproj",
       "packagesPath": "/Users/aaronenander/.nuget/packages/",
-      "outputPath": "/Users/aaronenander/Skolan/Exercise1/obj/",
+      "outputPath": "/Users/aaronenander/Skolan/Exercise2/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/aaronenander/.nuget/NuGet/NuGet.Config"
